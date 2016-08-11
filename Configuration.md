@@ -61,14 +61,6 @@ Default: **blackColor**
 
 The background color of the bar itself.
 
-### Background color opacity `backgroundOpacity`
-
-Required: **Yes**  
-Type: **CGFloat**  
-Default: **0.85**
-
-The opacity of the background color of the bar.
-
 ### Image tint `image`
 
 Required: **Yes**  
