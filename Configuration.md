@@ -85,6 +85,53 @@ Default: **whiteColor**
 
 The text color for the body label.
 
+## Callbacks `GTAlertBarCallbacks`
+
+### User tapped on bar `userTappedOnBar`
+
+Required: **No**  
+Type: **`(bar: GTAlertBar) -> (Void)`**  
+Default: **Nil**
+
+Called when the user tapped on the bar. The "tapToDismiss" setting has no affect on this callback.
+
+```swift
+let options = GTAlertBarOptions()
+options.callbacks.userTappedOnBar = { (bar: GTAlertBar) in return
+    print("User tapped on bar")
+}
+```
+
+### Bar fully presented `barPresented`
+
+Required: **No**  
+Type: **`(bar: GTAlertBar) -> (Void)`**  
+Default: **Nil**
+
+Called when the bar was presented, after any animations have completed
+
+```swift
+let options = GTAlertBarOptions()
+options.callbacks.barPresented = { (bar: GTAlertBar) in return
+    print("Bar was presented")
+}
+```
+
+### Bar fully dismissed `barDismissed`
+
+Required: **No**  
+Type: **`(bar: GTAlertBar, userDismissed: Bool) -> (Void)`**  
+Default: **Nil**
+
+Called when the bar was dismissed, after any animations have completed
+
+```swift
+let options = GTAlertBarOptions()
+options.callbacks.userTappedOnBar = { (bar: GTAlertBar, userDismissed: Bool) in return
+    print("Bar was dismissed")
+}
+```
+
 ## Animation Options `GTAlerBarAnimations`
 
 ### Slide animations `enabled`
